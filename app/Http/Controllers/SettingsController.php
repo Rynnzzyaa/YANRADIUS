@@ -63,7 +63,7 @@ class SettingsController extends Controller
         ]);
 
         $data['password'] = Hash::make($data['password']);
-        $data['shift_location'] = 'Kantor Pusat NusaLink';
+        $data['shift_location'] = 'Kantor Pusat YANLINK';
         $data['checkin_time'] = now()->format('H:i') . ' WIB';
         $data['attendance_status'] = 'Hadir · Tepat Waktu';
 

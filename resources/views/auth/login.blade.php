@@ -10,9 +10,9 @@
   <div class="w-full max-w-md space-y-5">
     <div class="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
       <div class="flex items-center gap-3">
-        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-amber-400 to-amber-500 font-bold text-slate-950 shadow-sm">NL</div>
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-amber-400 to-amber-500 font-bold text-slate-950 shadow-sm">YL</div>
         <div>
-          <h1 class="text-base font-bold text-slate-900">NusaLink Core</h1>
+          <h1 class="text-base font-bold text-slate-900">YANLINK Core</h1>
           <p class="text-xs text-slate-500">ISP Billing &amp; FreeRADIUS Management System</p>
         </div>
       </div>
@@ -27,7 +27,7 @@
         @csrf
         <div>
           <label class="block text-xs font-semibold text-slate-700">Email Operator</label>
-          <input type="email" name="email" value="{{ old('email', 'admin@nusalink.net.id') }}" required class="mt-1.5 h-10 w-full rounded-xl border border-slate-200 bg-slate-50/70 px-3 text-sm focus:border-amber-400 focus:bg-white focus:outline-none" />
+          <input type="email" name="email" value="{{ old('email', 'admin@yanlink.net.id') }}" required class="mt-1.5 h-10 w-full rounded-xl border border-slate-200 bg-slate-50/70 px-3 text-sm focus:border-amber-400 focus:bg-white focus:outline-none" />
         </div>
         <div>
           <label class="block text-xs font-semibold text-slate-700">Password</label>

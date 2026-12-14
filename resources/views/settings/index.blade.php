@@ -30,7 +30,7 @@
       <div>
         <label class="text-[11px] text-slate-400">URL Halaman Isolir</label>
         <div class="mt-1 flex gap-2">
-          <input type="url" name="isolir_redirect_url" value="{{ $settings['isolir_redirect_url'] ?? 'http://isolir.nusalink.net.id' }}" required class="h-9 flex-1 rounded-xl border border-slate-200 bg-slate-50 px-3 text-xs dark:border-slate-700 dark:bg-slate-800" />
+          <input type="url" name="isolir_redirect_url" value="{{ $settings['isolir_redirect_url'] ?? 'http://isolir.yanlink.net.id' }}" required class="h-9 flex-1 rounded-xl border border-slate-200 bg-slate-50 px-3 text-xs dark:border-slate-700 dark:bg-slate-800" />
           <button type="submit" class="h-9 rounded-xl bg-amber-400 px-4 text-xs font-semibold text-slate-950 hover:bg-amber-500">Simpan</button>
         </div>
       </div>

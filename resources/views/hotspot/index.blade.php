@@ -28,7 +28,7 @@
         @foreach($pops as $pop)<option value="{{ $pop->id }}">{{ $pop->name }}</option>@endforeach
       </select>
       <input type="number" name="quantity" value="10" min="1" max="100" required class="h-9 rounded-xl border border-slate-200 bg-slate-50/70 px-3 text-xs dark:border-slate-700 dark:bg-slate-800" />
-      <input type="text" name="prefix" value="NL" maxlength="6" required class="h-9 rounded-xl border border-slate-200 bg-slate-50/70 px-3 text-xs dark:border-slate-700 dark:bg-slate-800" />
+      <input type="text" name="prefix" value="YL" maxlength="6" required class="h-9 rounded-xl border border-slate-200 bg-slate-50/70 px-3 text-xs dark:border-slate-700 dark:bg-slate-800" />
       <div class="flex gap-2">
         <input type="text" name="reseller_name" placeholder="Reseller / Kios" class="h-9 min-w-0 flex-1 rounded-xl border border-slate-200 bg-slate-50/70 px-3 text-xs dark:border-slate-700 dark:bg-slate-800" />
         <button type="submit" class="h-9 shrink-0 rounded-xl bg-amber-400 px-4 text-xs font-semibold text-slate-950 hover:bg-amber-500">Generate</button>

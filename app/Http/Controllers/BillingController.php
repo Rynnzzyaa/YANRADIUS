@@ -86,7 +86,7 @@ class BillingController extends Controller
         $invoice->load(['customer.pop', 'package', 'payments']);
 
         $company = [
-            'name' => SystemSetting::getValue('company_name', 'PT NusaLink Telematika Indonesia'),
+            'name' => SystemSetting::getValue('company_name', 'PT YANLINK Telematika Indonesia'),
             'phone' => SystemSetting::getValue('company_phone', '021-5098-1122'),
             'address' => SystemSetting::getValue('company_address', 'Jl. Kemang Raya No. 88, Jakarta Selatan'),
         ];

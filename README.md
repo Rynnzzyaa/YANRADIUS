@@ -1,4 +1,4 @@
-# NusaLink Core — ISP Billing & RADIUS Management System
+# YANLINK Core — ISP Billing & RADIUS Management System
 
 Aplikasi web lengkap manajemen **ISP Billing, PSB, CRM Pelanggan, Hotspot Voucher, Infrastruktur OLT/ODP, & FreeRADIUS** berbasis **Laravel 11 + Blade + Tailwind CSS + MySQL** untuk **Laragon** dan **MikroTik RouterOS**.
 
@@ -19,27 +19,27 @@ Aplikasi web lengkap manajemen **ISP Billing, PSB, CRM Pelanggan, Hotspot Vouche
 
 1. Copy/pindahkan folder project ini ke web root Laragon:
    ```
-   C:\laragon\www\nusalink-radius-billing
+   C:\laragon\www\yanlink-radius-billing
    ```
 2. Klik **Start All** di Laragon (Apache/Nginx + MySQL).
 3. Buka **Terminal bawaan Laragon** (`Menu -> Terminal`), lalu jalankan:
    ```powershell
-   cd C:\laragon\www\nusalink-radius-billing
+   cd C:\laragon\www\yanlink-radius-billing
    .\setup-laragon.ps1
    ```
 4. Klik **Reload** di Laragon, lalu buka:
-   - `http://nusalink-radius-billing.test`
+   - `http://yanlink-radius-billing.test`
 
 ### Akun Demo (Password: `password123`)
-- **Super Admin:** `admin@nusalink.net.id`
-- **NOC / Teknisi:** `noc@nusalink.net.id`
-- **Kasir / Admin Billing:** `kasir@nusalink.net.id`
+- **Super Admin:** `admin@yanlink.net.id`
+- **NOC / Teknisi:** `noc@yanlink.net.id`
+- **Kasir / Admin Billing:** `kasir@yanlink.net.id`
 
 ---
 
 ## Integrasi FreeRADIUS + MikroTik
 
-1. Jalankan container FreeRADIUS yang membaca langsung database `nusalink_radius` milik MySQL Laragon:
+1. Jalankan container FreeRADIUS yang membaca langsung database `yanlink_radius` milik MySQL Laragon:
    ```bash
    docker compose up -d
    ```

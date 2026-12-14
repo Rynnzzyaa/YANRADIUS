@@ -83,7 +83,7 @@
       </tfoot>
     </table>
 
-    <p class="mt-6 text-center text-[11px] text-slate-400">Terima kasih atas kepercayaan Anda menggunakan layanan NusaLink ISP. Pembayaran terkonfirmasi akan mengaktifkan layanan secara otomatis.</p>
+    <p class="mt-6 text-center text-[11px] text-slate-400">Terima kasih atas kepercayaan Anda menggunakan layanan YANLINK ISP. Pembayaran terkonfirmasi akan mengaktifkan layanan secara otomatis.</p>
   </div>
 </body>
 </html>

@@ -43,7 +43,7 @@
       </a>
       <div class="brand-text min-w-0">
         <div class="flex items-center gap-1.5">
-          <span class="truncate text-sm font-bold tracking-tight text-slate-900 dark:text-white">NusaLink</span>
+          <span class="truncate text-sm font-bold tracking-tight text-slate-900 dark:text-white">YANLINK</span>
           <span class="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-amber-800 dark:bg-amber-500/20 dark:text-amber-300">RADIUS</span>
         </div>
         <p class="truncate text-[11px] font-medium text-slate-400 dark:text-slate-500">ISP Billing &amp; NOC Suite</p>
@@ -280,11 +280,11 @@
     function toggleTheme() {
       const nextDark = !document.documentElement.classList.contains('dark');
       document.documentElement.classList.toggle('dark', nextDark);
-      try { localStorage.setItem('nusalink-theme', nextDark ? 'dark' : 'light'); } catch (_) {}
+      try { localStorage.setItem('yanlink-theme', nextDark ? 'dark' : 'light'); } catch (_) {}
       syncThemeIcons();
     }
     (function () {
-      try { if (localStorage.getItem('nusalink-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (_) {}
+      try { if (localStorage.getItem('yanlink-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (_) {}
       syncThemeIcons();
     })();
   </script>

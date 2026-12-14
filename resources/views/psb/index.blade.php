@@ -97,7 +97,7 @@
                 <input id="user-{{ $psb->id }}" type="text" name="username" required value="{{ Str::slug(explode(' ', $psb->full_name)[0]) . '.' . strtolower(substr($psb->registration_code, -4)) }}" placeholder="Username PPPoE *" class="h-9 min-w-0 flex-1 rounded-xl border border-slate-200 bg-slate-50 px-3 font-mono text-xs dark:border-slate-700 dark:bg-slate-800" />
                 <button type="button" onclick="genCreds({{ $psb->id }})" class="h-9 rounded-xl border border-amber-300 bg-amber-50 px-2.5 text-[11px] font-semibold text-amber-900">Auto</button>
               </div>
-              <input id="pass-{{ $psb->id }}" type="text" name="password" required value="nusa{{ random_int(1000,9999) }}" placeholder="Password PPPoE *" class="h-9 rounded-xl border border-slate-200 bg-slate-50 px-3 font-mono text-xs dark:border-slate-700 dark:bg-slate-800" />
+              <input id="pass-{{ $psb->id }}" type="text" name="password" required value="yan{{ random_int(1000,9999) }}" placeholder="Password PPPoE *" class="h-9 rounded-xl border border-slate-200 bg-slate-50 px-3 font-mono text-xs dark:border-slate-700 dark:bg-slate-800" />
               <input type="text" name="ont_sn" required placeholder="SN ONT (mis. ZTEGC81A99) *" class="h-9 rounded-xl border border-slate-200 bg-slate-50 px-3 font-mono text-xs dark:border-slate-700 dark:bg-slate-800" />
               <input type="text" name="mac_address" placeholder="MAC Address ONT" class="h-9 rounded-xl border border-slate-200 bg-slate-50 px-3 font-mono text-xs dark:border-slate-700 dark:bg-slate-800" />
               <select name="olt_device_id" class="h-9 rounded-xl border border-slate-200 bg-slate-50 px-3 text-xs dark:border-slate-700 dark:bg-slate-800">
@@ -129,7 +129,7 @@
     function genCreds(id) {
       const rand = Math.random().toString(36).substring(2, 7);
       document.getElementById('user-' + id).value = 'pppoe_' + rand + '_' + id;
-      document.getElementById('pass-' + id).value = 'nl' + Math.floor(100000 + Math.random() * 900000);
+      document.getElementById('pass-' + id).value = 'yl' + Math.floor(100000 + Math.random() * 900000);
     }
   </script>
 @endsection

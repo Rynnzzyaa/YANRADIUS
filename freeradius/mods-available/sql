@@ -7,7 +7,7 @@ sql {
     port = 3306
     login = "root"
     password = ""
-    radius_db = "nusalink_radius"
+    radius_db = "yanlink_radius"
 
     acct_table1 = "radacct"
     acct_table2 = "radacct"

@@ -1,7 +1,7 @@
 services:
   freeradius:
     image: freeradius/freeradius-server:latest
-    container_name: nusalink-freeradius
+    container_name: yanlink-freeradius
     restart: unless-stopped
     ports:
       - "1812:1812/udp"

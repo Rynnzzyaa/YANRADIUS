@@ -16,7 +16,7 @@ class DatabaseSeeder extends Seeder
         DB::table('users')->insert([
             [
                 'name' => 'Raka Pratama',
-                'email' => 'admin@nusalink.net.id',
+                'email' => 'admin@yanlink.net.id',
                 'role' => 'super_admin',
                 'shift_name' => 'Helpdesk Pagi',
                 'shift_hours' => '07:00 – 15:00 WIB',
@@ -30,7 +30,7 @@ class DatabaseSeeder extends Seeder
             ],
             [
                 'name' => 'Deni Kurniawan',
-                'email' => 'noc@nusalink.net.id',
+                'email' => 'noc@yanlink.net.id',
                 'role' => 'noc_teknisi',
                 'shift_name' => 'NOC Shift Siang',
                 'shift_hours' => '15:00 – 23:00 WIB',
@@ -44,7 +44,7 @@ class DatabaseSeeder extends Seeder
             ],
             [
                 'name' => 'Sinta Dewi',
-                'email' => 'kasir@nusalink.net.id',
+                'email' => 'kasir@yanlink.net.id',
                 'role' => 'kasir_billing',
                 'shift_name' => 'Kasir Loket Pusat',
                 'shift_hours' => '08:00 – 17:00 WIB',
@@ -107,11 +107,11 @@ class DatabaseSeeder extends Seeder
 
         // 4. Pengaturan Dasar Sistem
         DB::table('system_settings')->insert([
-            ['key' => 'company_name', 'value' => 'NusaLink ISP', 'group' => 'general', 'created_at' => $now, 'updated_at' => $now],
+            ['key' => 'company_name', 'value' => 'YANLINK ISP', 'group' => 'general', 'created_at' => $now, 'updated_at' => $now],
             ['key' => 'company_phone', 'value' => '0812-0000-0000', 'group' => 'general', 'created_at' => $now, 'updated_at' => $now],
             ['key' => 'company_address', 'value' => 'Alamat Kantor ISP Anda', 'group' => 'general', 'created_at' => $now, 'updated_at' => $now],
             ['key' => 'default_ppn_percent', 'value' => '11', 'group' => 'billing', 'created_at' => $now, 'updated_at' => $now],
-            ['key' => 'isolir_redirect_url', 'value' => 'http://isolir.nusalink.net.id', 'group' => 'radius', 'created_at' => $now, 'updated_at' => $now],
+            ['key' => 'isolir_redirect_url', 'value' => 'http://isolir.yanlink.net.id', 'group' => 'radius', 'created_at' => $now, 'updated_at' => $now],
         ]);
     }
 }

@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <title>Cetak Voucher Batch {{ $batch }} — NusaLink</title>
+  <title>Cetak Voucher Batch {{ $batch }} — YANLINK</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>@media print { .no-print { display: none !important; } body { background: #fff !important; } }</style>
 </head>
@@ -19,7 +19,7 @@
     @foreach($vouchers as $v)
       <div class="rounded-xl border border-slate-300 bg-white p-3.5 shadow-sm break-inside-avoid">
         <div class="flex items-center justify-between border-b border-dashed border-slate-200 pb-2">
-          <span class="text-xs font-bold">NusaLink WiFi</span>
+          <span class="text-xs font-bold">YANLINK WiFi</span>
           <span class="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold text-amber-900">Rp {{ number_format($v->price, 0, ',', '.') }}</span>
         </div>
         <div class="my-2.5 text-center">

@@ -1,5 +1,5 @@
 # ==============================================================================
-# Script Integrasi MikroTik RouterOS -> NusaLink FreeRADIUS & Billing
+# Script Integrasi MikroTik RouterOS -> YANLINK FreeRADIUS & Billing
 # Ganti <IP_SERVER_RADIUS> dengan IP server/PC yang menjalankan FreeRADIUS.
 # ==============================================================================
 
@@ -10,7 +10,7 @@ add name=pool-hotspot ranges=172.16.10.10-172.16.10.250
 add name=isolir-pool ranges=10.254.0.10-10.254.0.250
 
 /radius
-add service=ppp,hotspot address=<IP_SERVER_RADIUS> secret="NusaLinkRadiusSecret2026" authentication-port=1812 accounting-port=1813 timeout=3000ms
+add service=ppp,hotspot address=<IP_SERVER_RADIUS> secret="YanLinkRadiusSecret2026" authentication-port=1812 accounting-port=1813 timeout=3000ms
 
 /radius incoming
 set accept=yes port=3799

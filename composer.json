@@ -1,7 +1,7 @@
 {
-    "name": "nusalink/radius-billing",
+    "name": "yanlink/radius-billing",
     "type": "project",
-    "description": "NusaLink Core — ISP Billing, PPPoE, Hotspot Voucher & NOC Management for Laravel + FreeRADIUS",
+    "description": "YANLINK Core — ISP Billing, PPPoE, Hotspot Voucher & NOC Management for Laravel + FreeRADIUS",
     "keywords": ["laravel", "radius", "freeradius", "mikrotik", "isp", "billing"],
     "license": "MIT",
     "require": {
