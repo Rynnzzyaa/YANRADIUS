@@ -1,0 +1,14 @@
+services:
+  freeradius:
+    image: freeradius/freeradius-server:latest
+    container_name: nusalink-freeradius
+    restart: unless-stopped
+    ports:
+      - "1812:1812/udp"
+      - "1813:1813/udp"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./freeradius/mods-available/sql:/etc/freeradius/mods-enabled/sql:ro
+      - ./freeradius/sites-available/default:/etc/freeradius/sites-enabled/default:ro
+    command: ["freeradius", "-X"]
